@@ -105,6 +105,21 @@ Running list of the projects, domains and Figma links Gab shares. The site is bu
 - **Not linked on purpose:** GitHub/GitLab profiles (handoff item 6: link a code profile only if it has something to show), phone number, Pinterest.
 - **Masking script** (outside the repo, session scratchpad): rebuilds any masked image if a screenshot needs to change.
 
+## Redesign brief v2 (Gab, Dec 12, 2026)
+
+- Site is live (GitHub Pages from `claude/bold-brown-cqsksp`): https://fallengospel.github.io/GabD-PortfolioExperience/
+- Asked for:
+  - Deep research on what gets attention, what employers want, and what keeps them interested.
+  - In a few seconds a visitor knows who Gab is, his experience and what he brings.
+  - Revamp the design, style and structure from that research.
+  - Visual over text, keeping all needed information and showing skills.
+  - Any existing content can be reused.
+- Answers:
+  - **Positioning:** hybrid, a PM who designs.
+  - **Market:** remote / international.
+  - **Story:** compress it to a visual timeline; remove the drafted margin notes unless Gab sends his own.
+  - **Proof:** none extra for now; use only verified counts (design files, audits, design system).
+
 ## Projects
 
 ### 1. PM Assistant App
