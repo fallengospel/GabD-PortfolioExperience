@@ -1,8 +1,8 @@
 # Gabriel Dominic Amores · Portfolio
 
-A static portfolio site: no build step, no framework. Open `index.html` in a browser, or serve the folder with any static host.
+A static portfolio site with no framework. A small Node script generates the pages from one content file; the output is plain HTML and CSS that any static host can serve.
 
-Planned address (GitHub Pages): https://fallengospel.github.io/GabD-PortfolioExperience/
+Live (GitHub Pages): https://fallengospel.github.io/GabD-PortfolioExperience/
 
 ## What's here
 
