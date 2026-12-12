@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cut opening a request from 4 steps to 1 for call-center agents · Gabriel Dominic Amores</title>
+  <meta name="description" content="Agents approve healthcare requests that arrive by chat, email and portal. I audited all 22 screens against the brandbook and WCAG 2.2 AA, logged 52 findings, then redesigned the flow so it stays the same but takes fewer steps.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Gabriel Dominic Amores">
+  <link rel="canonical" href="https://fallengospel.github.io/GabD-PortfolioExperience/work/call-center-queue.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cut opening a request from 4 steps to 1 for call-center agents · Gabriel Dominic Amores">
+  <meta property="og:description" content="Agents approve healthcare requests that arrive by chat, email and portal. I audited all 22 screens against the brandbook and WCAG 2.2 AA, logged 52 findings, then redesigned the flow so it stays the same but takes fewer steps.">
+  <meta property="og:image" content="https://fallengospel.github.io/GabD-PortfolioExperience/assets/img/work/nvqs-after-approval.webp">
+  <meta name="theme-color" content="#E8EBEF">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="bar">
+    <div class="wrap bar__in">
+      <a class="bar__name" href="../index.html"><span class="bar__mark" aria-hidden="true"></span>Gab Amores</a>
+      <nav aria-label="Sections">
+        <ul class="bar__nav">
+          <li><a href="../index.html#work" aria-current="page">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#playground">Playground</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="bar__cta">
+        <a class="btn btn--ghost btn--sm" href="../assets/Gabriel-Dominic-Amores-Resume.pdf" download>Résumé</a>
+        <a class="btn btn--primary btn--sm" href="mailto:amores_dominic@yahoo.com">Email me</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap case">
+      <p class="crumbs"><a href="../index.html#work">Work</a> / Non-voice queueing system</p>
+      <p class="label"><code>NVQS</code>UX audit and redesign · 2026</p>
+      <h1 class="case__title">Cut opening a request from 4 steps to 1 for call-center agents</h1>
+      <p class="case__summary">Agents approve healthcare requests that arrive by chat, email and portal. I audited all 22 screens against the brandbook and WCAG 2.2 AA, logged 52 findings, then redesigned the flow so it stays the same but takes fewer steps.</p>
+      <dl class="glance">
+        <div><dt>Role</dt><dd>UX audit, redesign, developer notes</dd></div>
+        <div><dt>Type</dt><dd>UX audit and redesign</dd></div>
+        <div><dt>Platform</dt><dd>Internal web app</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Client</dt><dd>Call-center tool for a healthcare company (confidential)</dd></div>
+      </dl>
+      <ul class="results" aria-label="Key numbers">
+        <li><b>4 → 1</b><span>steps to open a request</span></li>
+        <li><b>52</b><span>findings, 12 high severity</span></li>
+        <li><b>0 px</b><span>scroll to reach the decision (was 1,150)</span></li>
+        <li><b>5.03:1</b><span>contrast on the hold button (was 1.53:1)</span></li>
+      </ul>
+      <figure class="case__hero"><a href="../assets/img/work/nvqs-after-approval.webp" target="_blank" rel="noopener"><img src="../assets/img/work/nvqs-after-approval.webp" alt="Redesigned approval workspace: request details, procedures with a total checked against the member's limit, a reference side panel and a pinned decision bar." decoding="async" fetchpriority="high"></a></figure>
+      <nav class="toc" aria-label="On this page"><a href="#problem-h">Problem</a><a href="#ba-h">Before and after</a><a href="#dec-h">Decisions</a><a href="#res-h">Results</a></nav>
+
+      <section class="block" aria-labelledby="problem-h">
+        <h2 id="problem-h">The problem</h2>
+        <p class="lead">Agents work a live queue under time targets. The old screens made them copy an ID between dialogs, open pop-ups that covered the request they were judging, and scroll 1,150 px to reach Approve. Most text was 9.5–11 px with low contrast.</p>
+      </section>
+      <section class="block" aria-labelledby="ba-h">
+          <h2 id="ba-h">Before and after</h2>
+          <div class="ba">
+            <figure><span class="tag tag--before">Before</span><a href="../assets/img/work/nvqs-before-approval.webp" target="_blank" rel="noopener"><img src="../assets/img/work/nvqs-before-approval.webp" alt="Original approval page: a long page with small text and decision buttons far below." loading="lazy" decoding="async"></a></figure>
+            <figure><span class="tag tag--after">After</span><a href="../assets/img/work/nvqs-after-approval.webp" target="_blank" rel="noopener"><img src="../assets/img/work/nvqs-after-approval.webp" alt="Redesigned approval workspace with everything on one screen and a pinned decision bar." loading="lazy" decoding="async"></a></figure>
+          </div>
+        </section>
+      <section class="block" aria-labelledby="dec-h">
+        <h2 id="dec-h">What I decided</h2>
+        <div class="decisions">
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">1</span>
+              <h3>Start from the row</h3>
+              <p>Every row in the queue now has its own Start button.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>4 steps: copy ID, open dialog, paste, start.</p><p><span class="tag tag--after">After</span>1 step: Start on the row.</p></div>
+            </div>
+            
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">2</span>
+              <h3>Keep the request in view</h3>
+              <p>Four blocking pop-ups became one side panel with real tabs. The member's benefit limit sits next to the total.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>Pop-ups hide the request.</p><p><span class="tag tag--after">After</span>Side panel; request stays visible.</p></div>
+            </div>
+            
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">3</span>
+              <h3>Pin the decision</h3>
+              <p>The decision bar is pinned, and Approve shows a short summary first so nobody confirms blind.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>Decision 1,150 px down; blind confirm.</p><p><span class="tag tag--after">After</span>Pinned bar; summary before approving.</p></div>
+            </div>
+            
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">4</span>
+              <h3>Make it readable</h3>
+              <p>Nothing under 11 px, every text pair at 4.5:1 or better, one spelling for the request ID, sentence case and no shouting copy.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>9.5 px labels at 3.47:1.</p><p><span class="tag tag--after">After</span>11 px minimum, 4.5:1 minimum.</p></div>
+            </div>
+            
+          </article>
+        </div>
+      </section>
+      <section class="block" aria-labelledby="res-h">
+        <h2 id="res-h">Where it landed</h2>
+        <p class="lead">Same flow, fewer steps: the redesign removes the copy-paste loop, the modal that hid the request, the toggle that hid procedures and the long scroll. The changes are in the developer handoff; production results aren't measured yet.</p>
+        <aside class="ai-note"><b>How I used AI</b><p>Screens drafted with AI assistance from my findings and flows. The audit, priorities and final layouts are mine.</p></aside>
+        <div class="gallery"><figure><a href="../assets/img/work/nvqs-fewer-steps-table.webp" target="_blank" rel="noopener"><img src="../assets/img/work/nvqs-fewer-steps-table.webp" alt="Table of agent tasks comparing old and new steps." loading="lazy" decoding="async"></a><figcaption>What got shorter, task by task.</figcaption></figure></div>
+        <p class="fine">Numbers describe the design work (counts from the files and audits), not business results, unless stated.</p>
+      </section>
+      <div class="actions case__end">
+        
+        <a class="btn btn--ghost" href="construction-budget.html">Next: Construction budget monitoring system</a>
+        <a class="btn btn--ghost" href="../index.html#work">All work</a>
+      </div>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <p>© 2026 Gabriel Dominic Amores · Cebu, Philippines · GMT+8</p>
+      <p>Client names and data are hidden on purpose. Built by me, with AI as a partner.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

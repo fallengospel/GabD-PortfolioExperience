@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Made a construction budget tool's numbers add up, and fixed all 28 audit issues · Gabriel Dominic Amores</title>
+  <meta name="description" content="A tool that tracks project budgets from groundwork to turnover. Its screens disagreed with themselves: progress said 8.7% while most of the budget was spent. I audited it, found 28 issues including 3 critical, and resolved every one in the redesign.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Gabriel Dominic Amores">
+  <link rel="canonical" href="https://fallengospel.github.io/GabD-PortfolioExperience/work/construction-budget.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Made a construction budget tool's numbers add up, and fixed all 28 audit issues · Gabriel Dominic Amores">
+  <meta property="og:description" content="A tool that tracks project budgets from groundwork to turnover. Its screens disagreed with themselves: progress said 8.7% while most of the budget was spent. I audited it, found 28 issues including 3 critical, and resolved every one in the redesign.">
+  <meta property="og:image" content="https://fallengospel.github.io/GabD-PortfolioExperience/assets/img/work/construction-budget-after.webp">
+  <meta name="theme-color" content="#E8EBEF">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="bar">
+    <div class="wrap bar__in">
+      <a class="bar__name" href="../index.html"><span class="bar__mark" aria-hidden="true"></span>Gab Amores</a>
+      <nav aria-label="Sections">
+        <ul class="bar__nav">
+          <li><a href="../index.html#work" aria-current="page">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#playground">Playground</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="bar__cta">
+        <a class="btn btn--ghost btn--sm" href="../assets/Gabriel-Dominic-Amores-Resume.pdf" download>Résumé</a>
+        <a class="btn btn--primary btn--sm" href="mailto:amores_dominic@yahoo.com">Email me</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap case">
+      <p class="crumbs"><a href="../index.html#work">Work</a> / Construction budget monitoring system</p>
+      <p class="label"><code>BMS</code>UX audit and redesign · 2026</p>
+      <h1 class="case__title">Made a construction budget tool's numbers add up, and fixed all 28 audit issues</h1>
+      <p class="case__summary">A tool that tracks project budgets from groundwork to turnover. Its screens disagreed with themselves: progress said 8.7% while most of the budget was spent. I audited it, found 28 issues including 3 critical, and resolved every one in the redesign.</p>
+      <dl class="glance">
+        <div><dt>Role</dt><dd>UX audit, redesign, components</dd></div>
+        <div><dt>Type</dt><dd>UX audit and redesign</dd></div>
+        <div><dt>Platform</dt><dd>Web app</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Client</dt><dd>Budget tool for construction teams (confidential)</dd></div>
+      </dl>
+      <ul class="results" aria-label="Key numbers">
+        <li><b>28/28</b><span>audit issues resolved</span></li>
+        <li><b>3</b><span>critical issues fixed</span></li>
+        <li><b>1 → 3</b><span>long payment form split into steps</span></li>
+        <li><b>30+</b><span>components built from an unconnected brandbook</span></li>
+      </ul>
+      <figure class="case__hero"><a href="../assets/img/work/construction-budget-after.webp" target="_blank" rel="noopener"><img src="../assets/img/work/construction-budget-after.webp" alt="Redesigned dashboard with four stat cards, a labelled spending chart, a 'needs attention' list and a projects table." decoding="async" fetchpriority="high"></a></figure>
+      <nav class="toc" aria-label="On this page"><a href="#problem-h">Problem</a><a href="#ba-h">Before and after</a><a href="#dec-h">Decisions</a><a href="#res-h">Results</a></nav>
+
+      <section class="block" aria-labelledby="problem-h">
+        <h2 id="problem-h">The problem</h2>
+        <p class="lead">Project teams couldn't trust the numbers: progress and spending disagreed, and reports showed more spent than the whole budget. A guest account had admin rights, a delete icon sat on every row, and a 1,600 px payment form put Save at the top.</p>
+      </section>
+      <section class="block" aria-labelledby="ba-h">
+          <h2 id="ba-h">Before and after</h2>
+          <div class="ba">
+            <figure><span class="tag tag--before">Before</span><a href="../assets/img/work/construction-budget-before.webp" target="_blank" rel="noopener"><img src="../assets/img/work/construction-budget-before.webp" alt="Original dashboard with six equal tiles, a donut chart and a top-projects list." loading="lazy" decoding="async"></a></figure>
+            <figure><span class="tag tag--after">After</span><a href="../assets/img/work/construction-budget-after.webp" target="_blank" rel="noopener"><img src="../assets/img/work/construction-budget-after.webp" alt="Redesigned dashboard leading with what needs attention." loading="lazy" decoding="async"></a></figure>
+          </div>
+        </section>
+      <section class="block" aria-labelledby="dec-h">
+        <h2 id="dec-h">What I decided</h2>
+        <div class="decisions">
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">1</span>
+              <h3>One formula everywhere</h3>
+              <p>Spent ÷ budget on every bar, card and report, with totals that reconcile.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>8.7% progress, 78% spent.</p><p><span class="tag tag--after">After</span>One number, everywhere.</p></div>
+            </div>
+            
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">2</span>
+              <h3>Make risky actions deliberate</h3>
+              <p>Delete moved into a menu and needs the project name typed. Role changes need a reason; outside users start as Viewers.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>Delete on every row; guest with admin rights.</p><p><span class="tag tag--after">After</span>Typed confirmation; role change with a reason.</p></div>
+            </div>
+            
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">3</span>
+              <h3>Break the long form into steps</h3>
+              <p>Payment entry became three steps that change with the payment method and show the budget impact before saving.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>One 1,600 px form, Save at the top.</p><p><span class="tag tag--after">After</span>Three steps with a review.</p></div>
+            </div>
+            <figure class="decision__img"><a href="../assets/img/work/construction-budget-payment-steps.webp" target="_blank" rel="noopener"><img src="../assets/img/work/construction-budget-payment-steps.webp" alt="Three-step add-payment flow ending in a review with the budget impact." loading="lazy" decoding="async"></a><figcaption>Details, method, review.</figcaption></figure>
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">4</span>
+              <h3>Connect the brand to the screens</h3>
+              <p>The brandbook had no components behind it. I built 30+, and the payments screen was later rebuilt only from DX Design System parts.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>0 components, 0 variables.</p><p><span class="tag tag--after">After</span>30+ components; DX system compatible.</p></div>
+            </div>
+            <figure class="decision__img"><a href="../assets/img/work/construction-budget-dx-system.webp" target="_blank" rel="noopener"><img src="../assets/img/work/construction-budget-dx-system.webp" alt="Payments list rebuilt from DX Design System components." loading="lazy" decoding="async"></a><figcaption>The same screen, from the DX Design System.</figcaption></figure>
+          </article>
+        </div>
+      </section>
+      <section class="block" aria-labelledby="res-h">
+        <h2 id="res-h">Where it landed</h2>
+        <p class="lead">All 28 findings are marked resolved in the redesign, each linked to the screen that fixes it. The redesign covers about 20 screens and 30 dialogs built from components, with 'what changed' and accessibility notes on every page.</p>
+        <aside class="ai-note"><b>How I used AI</b><p>Screens drafted with AI assistance from my audit and flows. Every finding and fix was mine to decide and check.</p></aside>
+        
+        <p class="fine">Numbers describe the design work (counts from the files and audits), not business results, unless stated.</p>
+      </section>
+      <div class="actions case__end">
+        
+        <a class="btn btn--ghost" href="farmer-to-financing.html">Next: Farmer to financing</a>
+        <a class="btn btn--ghost" href="../index.html#work">All work</a>
+      </div>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <p>© 2026 Gabriel Dominic Amores · Cebu, Philippines · GMT+8</p>
+      <p>Client names and data are hidden on purpose. Built by me, with AI as a partner.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

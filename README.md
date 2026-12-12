@@ -8,35 +8,32 @@ Planned address (GitHub Pages): https://fallengospel.github.io/GabD-PortfolioExp
 
 | Path | What it is |
 |---|---|
-| `index.html` | Home: hero, story (five chapters), work, résumé summary, contact |
-| `work/dx-design-system.html` | Full case study: DX Design System |
-| `resume.html` | Printable résumé |
-| `assets/Gabriel-Dominic-Amores-Resume.pdf` | The same résumé as a PDF |
-| `assets/js/projects.js` | **All project content.** Edit this file to add or update projects |
-| `assets/js/site.js` | Renders the projects and highlights the current section in the top bar |
+| `content/portfolio.mjs` | **All content**: profile, proof numbers, skills, experience, case studies, playground |
+| `scripts/build.mjs` | Generates `index.html`, every `work/*.html` page and `sitemap.xml` from the content |
+| `index.html` | Home (generated): hero, proof strip, work with filters, experience, skills, playground, contact |
+| `work/*.html` | One case study per project (generated, same template) |
+| `resume.html` | Printable résumé (hand-written) |
+| `assets/Gabriel-Dominic-Amores-Resume.pdf` | The résumé as a PDF |
 | `assets/css/site.css` | All styles |
-| `assets/img/work/` | Screenshots (WebP). Client details are already masked |
-| `PROJECT_NOTES.md` | Research notes on every project, privacy rules and decisions |
+| `assets/js/site.js` | Work filters and section highlighting; pages work without it |
+| `assets/img/work/` | Screenshots (WebP), client details masked |
+| `docs/RESEARCH.md` | The portfolio research behind the v2 design |
+| `PROJECT_NOTES.md` | Notes on every project, privacy rules and decisions |
 
-## Update a project
+## Update content
 
-1. Open `assets/js/projects.js`.
-2. Find the project in `dx` (DX Form work) or `personal` (after-hours builds) and change the text.
-3. To add one, copy an existing entry, give it a new `id`, and fill in the fields.
-4. Put screenshots in `assets/img/work/` with a descriptive file name, and write `alt` text that describes the screen.
+1. Edit `content/portfolio.mjs`.
+2. Run `node scripts/build.mjs` (Node 18+). It rewrites `index.html`, `work/*.html` and `sitemap.xml`.
+3. Commit and push. GitHub Pages redeploys automatically.
+
+To add a case study, copy an entry in `cases`, give it a new `slug`, and fill in every field. The card on the home page and its page in `/work/` are both generated. The first case in the list gets the wide card.
 
 **Privacy rule:** never put a client's name, logo, people, emails or IDs in text, file names, alt text or screenshots. Mask them before adding an image.
 
-## Promote a card to a full case study
-
-1. Copy `work/dx-design-system.html` to `work/<project-id>.html` and rewrite it: context, role, problem, decisions (with before/after), outcome.
-2. Move the project from `dx` into `featured` in `projects.js`, and add `page: "work/<project-id>.html"` and `facts`.
-3. Add the new page to `sitemap.xml`.
-
 ## Update the résumé
 
-Edit `resume.html` and the short résumé list in `index.html`, then regenerate the PDF by opening `resume.html` in a browser and choosing **Print → Save as PDF** (A4). Save it over `assets/Gabriel-Dominic-Amores-Resume.pdf`.
+Edit `resume.html` (and `experience` in `content/portfolio.mjs`), then regenerate the PDF by opening `resume.html` in a browser and choosing **Print → Save as PDF** (A4). Save it over `assets/Gabriel-Dominic-Amores-Resume.pdf`.
 
-## Publish with GitHub Pages
+## Publishing
 
-In the repository on GitHub: **Settings → Pages → Build and deployment → Deploy from a branch**, then pick the branch and `/ (root)`. The `.nojekyll` file is already in place.
+GitHub Pages serves the `claude/bold-brown-cqsksp` branch from `/ (root)`. The `.nojekyll` file is in place.

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Replaced three conflicting status lists with one, in an 80-screen handoff · Gabriel Dominic Amores</title>
+  <meta name="description" content="Employees request cash advances and reimbursements, four kinds of approvers move them along, and accounting pays them out. I turned an AI-generated prototype and the old developer page into an 80-screen handoff file, organized by role and flow, with a note under every screen.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Gabriel Dominic Amores">
+  <link rel="canonical" href="https://fallengospel.github.io/GabD-PortfolioExperience/work/employee-payment-portal.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Replaced three conflicting status lists with one, in an 80-screen handoff · Gabriel Dominic Amores">
+  <meta property="og:description" content="Employees request cash advances and reimbursements, four kinds of approvers move them along, and accounting pays them out. I turned an AI-generated prototype and the old developer page into an 80-screen handoff file, organized by role and flow, with a note under every screen.">
+  <meta property="og:image" content="https://fallengospel.github.io/GabD-PortfolioExperience/assets/img/work/employee-portal-home.webp">
+  <meta name="theme-color" content="#E8EBEF">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="bar">
+    <div class="wrap bar__in">
+      <a class="bar__name" href="../index.html"><span class="bar__mark" aria-hidden="true"></span>Gab Amores</a>
+      <nav aria-label="Sections">
+        <ul class="bar__nav">
+          <li><a href="../index.html#work" aria-current="page">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#playground">Playground</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="bar__cta">
+        <a class="btn btn--ghost btn--sm" href="../assets/Gabriel-Dominic-Amores-Resume.pdf" download>Résumé</a>
+        <a class="btn btn--primary btn--sm" href="mailto:amores_dominic@yahoo.com">Email me</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap case">
+      <p class="crumbs"><a href="../index.html#work">Work</a> / Employee payment-request portal</p>
+      <p class="label"><code>EMP</code>Redesign and developer handoff · 2026</p>
+      <h1 class="case__title">Replaced three conflicting status lists with one, in an 80-screen handoff</h1>
+      <p class="case__summary">Employees request cash advances and reimbursements, four kinds of approvers move them along, and accounting pays them out. I turned an AI-generated prototype and the old developer page into an 80-screen handoff file, organized by role and flow, with a note under every screen.</p>
+      <dl class="glance">
+        <div><dt>Role</dt><dd>Flow mapping, redesign, handoff</dd></div>
+        <div><dt>Type</dt><dd>Redesign and developer handoff</dd></div>
+        <div><dt>Platform</dt><dd>Internal web app</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Client</dt><dd>Internal tool for a healthcare company (confidential)</dd></div>
+      </dl>
+      <ul class="results" aria-label="Key numbers">
+        <li><b>3 → 1</b><span>status lists (11, 10 and 7 statuses)</span></li>
+        <li><b>80</b><span>screens, each with developer notes</span></li>
+        <li><b>9 → 1</b><span>login screens, routed by role</span></li>
+        <li><b>24 → 1</b><span>confirmation screens into one dialog</span></li>
+      </ul>
+      <figure class="case__hero"><a href="../assets/img/work/employee-portal-home.webp" target="_blank" rel="noopener"><img src="../assets/img/work/employee-portal-home.webp" alt="Employee home with a returned-request banner and two requests tracked in five steps." decoding="async" fetchpriority="high"></a></figure>
+      <nav class="toc" aria-label="On this page"><a href="#problem-h">Problem</a><a href="#dec-h">Decisions</a><a href="#res-h">Results</a></nav>
+
+      <section class="block" aria-labelledby="problem-h">
+        <h2 id="problem-h">The problem</h2>
+        <p class="lead">The old system had grown by copying: nine login screens, 24 confirmation screens and three different status lists, one with a typo. Employees had no home of their own; they saw admin numbers.</p>
+      </section>
+      
+      <section class="block" aria-labelledby="dec-h">
+        <h2 id="dec-h">What I decided</h2>
+        <div class="decisions">
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">1</span>
+              <h3>One list of statuses</h3>
+              <p>Each status now has one database key, one label and one owner for the next step.</p>
+              
+            </div>
+            <figure class="decision__img"><a href="../assets/img/work/employee-portal-status-flow.webp" target="_blank" rel="noopener"><img src="../assets/img/work/employee-portal-status-flow.webp" alt="Diagram of a payment request's statuses with returned and cancelled paths." loading="lazy" decoding="async"></a><figcaption>Every status, and who moves it.</figcaption></figure>
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">2</span>
+              <h3>Answer the employee's real question</h3>
+              <p>Their home page answers 'where is my money?' in five plain steps.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>Admin KPIs on the employee home.</p><p><span class="tag tag--after">After</span>Five-step tracker per request.</p></div>
+            </div>
+            
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">3</span>
+              <h3>Merge what was copied</h3>
+              <p>One sign-in routes by role; one dialog pattern handles every stage action.</p>
+              <div class="mini-ba"><p><span class="tag tag--before">Before</span>9 logins, 24 confirm screens.</p><p><span class="tag tag--after">After</span>1 sign-in, 1 dialog pattern.</p></div>
+            </div>
+            
+          </article>
+          <article class="decision">
+            <div class="decision__text">
+              <span class="decision__n">4</span>
+              <h3>Design what was missing</h3>
+              <p>Forgot password, locked account, invitation set-up, expired session and no access didn't exist before.</p>
+              
+            </div>
+            
+          </article>
+        </div>
+      </section>
+      <section class="block" aria-labelledby="res-h">
+        <h2 id="res-h">Where it landed</h2>
+        <p class="lead">A gap report lists 13 items covered, 6 completed and 7 newly designed, plus 8 open questions for stakeholders before build.</p>
+        <aside class="ai-note"><b>How I used AI</b><p>Started from an AI-generated prototype (Claude Design). I compared it with the old system screen by screen and designed the missing flows.</p></aside>
+        
+        <p class="fine">Numbers describe the design work (counts from the files and audits), not business results, unless stated.</p>
+      </section>
+      <div class="actions case__end">
+        
+        <a class="btn btn--ghost" href="budget-management.html">Next: Budget management system</a>
+        <a class="btn btn--ghost" href="../index.html#work">All work</a>
+      </div>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <p>© 2026 Gabriel Dominic Amores · Cebu, Philippines · GMT+8</p>
+      <p>Client names and data are hidden on purpose. Built by me, with AI as a partner.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
